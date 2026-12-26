@@ -11,4 +11,6 @@ endif()
 
 add_subdirectory(common)
 add_subdirectory(unit)
-add_subdirectory(functional)
+if(ENABLE_FUNCTIONAL_TESTS)
+    add_subdirectory(functional)
+endif()

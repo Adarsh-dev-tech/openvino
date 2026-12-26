@@ -7,5 +7,7 @@ if(CMAKE_COMPILER_IS_GNUCXX AND CMAKE_CXX_COMPILER_VERSION VERSION_GREATER_EQUAL
     set(CMAKE_INTERPROCEDURAL_OPTIMIZATION_RELEASE ${ENABLE_LTO})
 endif()
 
-add_subdirectory(functional)
+if(ENABLE_FUNCTIONAL_TESTS)
+    add_subdirectory(functional)
+endif()
 add_subdirectory(unit)
